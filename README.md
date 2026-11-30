@@ -56,59 +56,35 @@ The database structure was designed and reviewed using MySQL Workbench to visual
 - **Git & GitHub** – Version control and project documentation.
 - **MAMP** – Local development environment.
 
-##  Project Screenshots
+## 📸 Project Screenshots
 
-The following screenshots demonstrate the database design, SQL queries, query results, and data visualization completed during this project.
+The following screenshots showcase the healthcare database design, SQL queries, data analysis, and visualization.
 
-### 1. Database Development and SQL Analysis
-
-![Database Development](screenshots/picture1.png)
+### 1. Database Development
+![Database Development](screenshots/Picture1.png)
 
 ### 2. Entity Relationship Diagram (ERD)
-
-![Healthcare Database ERD](screenshots/picture2.png)
-
-Visual representation of the healthcare database, including the doctors and hospitals tables and their structures.
+![Healthcare Database ERD](screenshots/Picture2.png)
 
 ### 3. Doctors Accepting New Patients
-
-![New Patients SQL Query](screenshots/picture3.png)
-
-SQL query used to count doctors who are currently accepting new patients.
+![New Patients SQL Query](screenshots/Picture3.png)
 
 ### 4. Doctors by Medical Specialty
-
-![Doctors by Specialty](screenshots/picture4.png)
-
-SQL query used to identify doctors specializing in Diabetes by checking multiple specialty columns.
+![Doctors by Specialty](screenshots/Picture4png.png)
 
 ### 5. SQL Query Results
-
-![SQL Query Results](screenshots/picture5.png)
-
-Database query execution and results using MySQL Workbench.
+![SQL Query Results](screenshots/Picture5.png)
 
 ### 6. Hospital Analysis by City
-
-![Hospital Analysis](screenshots/picture6.png)
-
-SQL aggregation used to group hospital records by city and sort the results by record count.
+![Hospital Analysis](screenshots/Picture6.png)
 
 ### 7. Additional SQL Analysis
-
-![Additional SQL Analysis](screenshots/picture7.png)
-
-Additional database queries and execution results demonstrating SQL development and data exploration.
+![Additional SQL Analysis](screenshots/Picture7.png)
 
 ### 8. Data Visualization: Doctors Accepting New Patients
+![Doctors Accepting New Patients Chart](screenshots/Picture8.png)
 
-![Doctors Accepting New Patients Chart](screenshots/picture8.png)
-
-Pie chart visualizing the availability of doctors accepting new patients:
-
-- **76%** of doctors are accepting new patients.
-- **24%** of doctors are not accepting new patients.
-
+The pie chart shows that 76% of doctors are accepting new patients, while 24% are not accepting new patients.
 ##  SQL Skills Demonstrated
 
 ### 1. Filtering Doctors Accepting New Patients
